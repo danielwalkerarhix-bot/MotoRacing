@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <title>Marketplace de Motos</title>
+  <link rel="stylesheet" href="marketplace.css">
+</head>
+
+<body>
+    
+  <header>
+    <div class="header-container">
+      <!-- Logo -->
+      <div class="logo">
+        <img src="img/logotipo3.png" alt="Logo Mundo de Motos">
+      </div>
+
+      <!-- Menú -->
+      <nav>
+        <ul class="menu">
+          <li><a href="#SCcompra">COMPRAR / VENDER</a></li>
+          <li><a href="#SCmarketplace">MARKETPLACE</a></li>
+          <li><a href="#SCfinanciar">FINANCIAR</a></li>
+          <li><a href="#SCseguros">SEGUROS</a></li>
+          <li><a href="#SCnoticias">NOTICIAS</a></li>
+        </ul>
+      </nav>
+
+      <!-- Usuario -->
+      <div class="usuario">
+        <a href="#" class="favorito">♡</a>
+        <a href="#" class="login">
+          <span>Ingresar</span>
+          <img src="img/favorito.png" alt="Usuario">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!--imagen de portada marketplace-->
+<section class="portada">
+  <div class="portada-inner">
+    <img src="img/portadas/portada_market.png" alt="Portada MotoRacing">
+  </div>
+</section>
+
+<div class="volver">
+  <li><a href="index.html">volver a inicio</a></li> 
+</div>
+
+  <div class="marketplace-container">
+
+    <!-- Barra lateral de filtros -->
+  <aside class="filters" id="filters">
+  <h2>Filtrar motos</h2>
+   <h4>¿Que moto buscas?</h4>
+  <input id="nombre-custom" type="text" placeholder="Boxer CT100" />
+
+  <!-- Rango de precio -->
+  <label for="precio">Precio máximo</label>
+  <input type="range" id="precio" min="2000000" max="250000000" step="2000000" value="250000000">
+  <p class="small">Hasta: <span id="precio-valor">$250.000.000</span></p>
+
+  <!-- Tipo Moto -->
+        <label for="tipo">Tipo de Moto</label>
+        <select id="tipo">
+          <option value="">Todos</option>
+          <option value="adventure">Adventure</option>
+          <option value="crusero">Crusero</option>
+          <option value="deportiva">Deportivas</option>
+          <option value="naked">Naked</option>
+          <option value="scooter">Scooter</option>
+        </select>
+
+  <!-- Año -->
+  <label for="anio">Año</label>
+  <select id="anio">
+    <option value="">Todos</option>
+    <option value="2025">2025</option>
+    <option value="2024">2024</option>
+    <option value="2023">2023</option>
+    <option value="2022">2022</option>
+    <option value="2021">2021</option>
+    <option value="2020">2020</option>
+    <option value="2019">2019</option>
+    <option value="2018">2018</option>
+    <option value="2017">2017</option>
+    <option value="2016">2016</option>
+    <option value="2015">2015</option>
+  </select>
+
+  <!-- Cilindraje (categorías) -->
+  <label for="cilindraje">Cilindraje</label>
+  <select id="cilindraje">
+    <option value="">Todos</option>
+    <option value="bajo">Bajo (70 - 299 cc)</option>
+    <option value="medio">Medio (300 - 699 cc)</option>
+    <option value="alto">Alto (700 - 1300 cc)</option>
+  </select>
+
+  <!-- Marca -->
+  <label for="marca">Marca</label>
+  <select id="marca">
+    <option value="">Todas</option>
+    <option value="yamaha">Yamaha</option>
+    <option value="honda">Honda</option>
+    <option value="suzuki">Suzuki</option>
+    <option value="kawasaki">Kawasaki</option>
+    <option value="ktm">KTM</option>
+    <option value="ducati">Ducati</option>
+    <option value="bajaj">Bajaj</option>
+  </select>
+
+  <!-- Ubicación: selección + búsqueda libre -->
+  <label for="ubicacion">Ubicación (ciudad)</label>
+  <select id="ubicacion">
+    <option value="">Todas</option>
+    <option value="bogota">Bogotá</option>
+    <option value="medellin">Medellín</option>
+    <option value="cali">Cali</option>
+    <option value="barranquilla">Barranquilla</option>
+    <option value="bucaramanga">Bucaramanga</option>
+    <option value="cartagena">Cartagena</option>
+  </select>
+
+  <label for="ubicacion-custom" class="small muted">O escribe otra ciudad</label>
+  <input id="ubicacion-custom" type="text" placeholder="Escribe la ciudad (ej. Sincé)" />
+
+  <button class="btn-filtrar">Aplicar filtros</button>
+
+  </aside>
+    <!-- Sección de motos -->
+    <main class="motos-section">
+    <!--llenado automatico con motos.js-->
+    </main>
+    <!-- Contenedor para los botones de paginación -->
+    <div class="pagination"></div>
+</div>
+
+  <!-- Footer oscuro -->
+<footer class="footer-dark">
+  <div class="footer-container">
+    
+    <div class="footer-col">
+      <h3>¿Necesitas ayuda?</h3>
+      <p>📲 <a href="#">Chatea con un asistente virtual</a></p>
+      <p>📝 <a href="#">Crea o edita tus solicitudes</a></p>
+      <p><strong>Horario de atención:</strong></p>
+      <p>Lunes a Viernes <br> 7:00 a.m. – 5:00 p.m.</p>
+      <p>Sábados <br> 8:00 a.m. – 1:00 p.m.</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Buscar</h3>
+      <ul>
+        <li><a href="#">Encuentra un carro</a></li>
+        <li><a href="#">Encuentra una moto</a></li>
+      </ul>
+
+      <h3>Vender</h3>
+      <ul>
+        <li><a href="#">Publicar mi vehículo</a></li>
+        <li><a href="#">Contactar a un asesor</a></li>
+      </ul>
+
+      <h3>Financiar</h3>
+      <ul>
+        <li><a href="#">Simular crédito</a></li>
+        <li><a href="#">Compra de cartera</a></li>
+        <li><a href="#">Tarjeta de Crédito AV Villas CarroYa</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Seguros</h3>
+      <ul>
+        <li><a href="#">Compra tu SOAT</a></li>
+        <li><a href="#">Compra tu Todo Riesgo</a></li>
+        <li><a href="#">Bicis y scooter</a></li>
+        <li><a href="#">Seguros de viajes</a></li>
+        <li><a href="#">Accidentes personales</a></li>
+        <li><a href="#">Vehículos pesados</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Servicios</h3>
+      <ul>
+        <li><a href="#">FacilPass</a></li>
+        <li><a href="#">Parqueadero a tu alcance</a></li>
+        <li><a href="#">Llantas, rines y accesorios</a></li>
+        <li><a href="#">Trámites Vehiculares</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Accesos rápidos</h3>
+      <ul>
+        <li><a href="#">Formulario para selección de canales</a></li>
+        <li><a href="#">Código de ética</a></li>
+        <li><a href="#">Línea ética ADL digital Lab</a></li>
+        <li><a href="#">Línea ética AVAL</a></li>
+        <li><a href="#">SAGRILAFT</a></li>
+        <li><a href="#">ABAC</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>📥 Descarga nuestra App en:</p>
+    <div class="apps">
+      <a href="#"><img src="img/playstore.png" alt="App Store"></a>
+      <a href="#"><img src="img/appstore.png" alt="Google Play"></a>
+    </div>
+    <p>© 2025 MOTORACING. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script src="motos.js"></script>
+<script src="main.js" defer></script>
+</body>
+</html>

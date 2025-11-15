@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pago de Moto</title>
+  <link rel="stylesheet" href="pagos.css">
+</head>
+<body>
+  <header>
+  <div class="logo">
+    <img src="img/logotipo3.png" alt="Logo Mundo de Motos">
+  </div>
+  <h1>Finalizar compra</h1>
+</header>
+
+    <div>
+        <li><a href="detalle_moto.html" style="text-decoration: none; margin-left: 280px; display: flex; margin-top: 25px; color: black; display: inline-block;">&#9664; atrás</a></li>
+    </div>
+  <section class="pago-contenedor">
+    <div class="detalle-moto">
+      <h2 id="nombre-moto">Cargando...</h2>
+      <img id="imagen-moto" src="" alt="Moto seleccionada">
+      <p id="precio-moto"></p>
+    </div>
+
+    <div class="metodos-pago">
+      <h3>Selecciona tu método de pago</h3>
+      <label><input type="radio" name="metodo" value="tarjeta">💳 Tarjeta de crédito o débito</label>
+      <label><input type="radio" name="metodo" value="transferencia">🏦 Transferencia bancaria</label>
+      <label><input type="radio" name="metodo" value="efectivo">💵 Prefiero pagar en efectivo</label>
+
+      <div id="mensaje-efectivo" class="mensaje-oculto">
+        <p>Acércate a cualquiera de nuestras oficinas autorizadas 
+        y menciona el código de pedido generado.</p>
+        <a href="#" id="generar-codigo">Generar código de pedido</a>
+      </div>
+
+      <button class="btn-confirmar">Confirmar pago</button>
+    </div>
+  </section>
+
+  <!-- Footer oscuro -->
+<footer class="footer-dark">
+  <div class="footer-container">
+    
+    <div class="footer-col">
+      <h3>¿Necesitas ayuda?</h3>
+      <p>📲 <a href="#">Chatea con un asistente virtual</a></p>
+      <p>📝 <a href="#">Crea o edita tus solicitudes</a></p>
+      <p><strong>Horario de atención:</strong></p>
+      <p>Lunes a Viernes <br> 7:00 a.m. – 5:00 p.m.</p>
+      <p>Sábados <br> 8:00 a.m. – 1:00 p.m.</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Buscar</h3>
+      <ul>
+        <li><a href="#">Encuentra un carro</a></li>
+        <li><a href="#">Encuentra una moto</a></li>
+      </ul>
+
+      <h3>Vender</h3>
+      <ul>
+        <li><a href="#">Publicar mi vehículo</a></li>
+        <li><a href="#">Contactar a un asesor</a></li>
+      </ul>
+
+      <h3>Financiar</h3>
+      <ul>
+        <li><a href="#">Simular crédito</a></li>
+        <li><a href="#">Compra de cartera</a></li>
+        <li><a href="#">Tarjeta de Crédito AV Villas CarroYa</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Seguros</h3>
+      <ul>
+        <li><a href="#">Compra tu SOAT</a></li>
+        <li><a href="#">Compra tu Todo Riesgo</a></li>
+        <li><a href="#">Bicis y scooter</a></li>
+        <li><a href="#">Seguros de viajes</a></li>
+        <li><a href="#">Accidentes personales</a></li>
+        <li><a href="#">Vehículos pesados</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Servicios</h3>
+      <ul>
+        <li><a href="#">FacilPass</a></li>
+        <li><a href="#">Parqueadero a tu alcance</a></li>
+        <li><a href="#">Llantas, rines y accesorios</a></li>
+        <li><a href="#">Trámites Vehiculares</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Accesos rápidos</h3>
+      <ul>
+        <li><a href="#">Formulario para selección de canales</a></li>
+        <li><a href="#">Código de ética</a></li>
+        <li><a href="#">Línea ética ADL digital Lab</a></li>
+        <li><a href="#">Línea ética AVAL</a></li>
+        <li><a href="#">SAGRILAFT</a></li>
+        <li><a href="#">ABAC</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>📥 Descarga nuestra App en:</p>
+    <div class="apps">
+      <a href="#"><img src="img/playstore.png" alt="App Store"></a>
+      <a href="#"><img src="img/appstore.png" alt="Google Play"></a>
+    </div>
+    <p>© 2025 MOTORACING. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+  <script src="pagos.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,509 @@
+html {
+  scroll-behavior: smooth;
+}
+/* ===== Estilo base ===== */
+body {
+  padding-top: 110px;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #111;
+  color: #eee;
+}
+
+/* Header */
+header {
+  background: #1a1a1a;
+  padding: 10px 30px; 
+  border-radius: 0 0 10px 10px;
+  margin: 0;
+  height: 95px;
+
+  position: fixed;   
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;  
+}
+
+/* Contenedor superior (logo, titulo, usuario) */
+.header-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+}
+
+/* Logo */
+.logo img {
+  width: 140px;
+  height: auto;
+  margin-top: -25px;
+}
+
+/* FIN Título */
+/* --------------------------- */
+/* Usuario */
+.usuario {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+  margin-top: -25px;
+}
+
+.usuario .favorito {
+  font-size: 35px;
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.usuario .favorito:hover {
+  color: red;
+}
+
+.usuario .login {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none; 
+  color: #f9f6f6;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.usuario .login:hover {
+  color: red;
+}
+
+.usuario .login img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  object-fit: cover;
+}
+
+.usuario img {
+  width: 35px;
+  border-radius: 50%;
+}
+/* FIN usuario */
+/* --------------------------- */
+/* Menú */
+nav {
+  text-align: center;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  padding: 4px 10px;
+  transition: 0.3s;
+  position: relative;
+}
+
+.menu li a.active {
+  color: red;
+}
+
+.menu li a::after {
+  content: "";
+  position: absolute;
+  bottom: -2px; 
+  left: 26PX;
+  width: 0%;
+  height: 2px;
+  background: red;
+  transition: width 0.3s ease;
+}
+
+/* Línea animada en hover */
+.menu li a:hover::after {
+  width: 50%;
+}
+
+/* Línea fija cuando está activo */
+.menu li a.active::after {
+  width: 50%;
+}
+
+.menu li a:hover {
+  color: red;
+}
+/* FIN Menú */
+
+.volver{
+  text-align: center;
+  margin-right:850px;
+  max-height: 5px;
+  margin-top: 1px;
+  padding: 10px;
+}
+
+.volver a{
+text-decoration: none;
+color: rgb(221, 210, 210);
+background-color: #484444;
+border-radius: 3px;
+}
+
+.volver li a:hover{
+  color: #de0e12;
+}
+
+/* portada */
+.portada {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  padding: 20px 20px;
+  background: transparent;
+  margin-left: 250px;
+}
+
+.portada-inner {
+  width: 100%;
+  max-width: 1200px; 
+}
+
+.portada img {
+  display: block;      
+  width: 100%;         
+  height: auto;
+  max-width: 1200px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+/* FIN portada */
+
+/* ===== Layout principal ===== */
+.marketplace-container {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  min-height: 100vh;
+}
+
+/* ===== Barra lateral de filtros ===== */
+.filters {
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-right: 1px solid #333;
+  border-radius: 10px;
+  margin-top: -270px;
+}
+
+.filters h2 {
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.filters label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  color: #ccc;
+  font-size: 0.95rem;
+}
+
+.filters select,
+.filters input[type="range"],
+.filters input[type="text"] {
+  width: 100%;
+  background-color: #222;
+  color: #eee;
+  border: 1px solid #444;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  box-sizing: border-box;
+}
+
+.filters input[type="text"]::placeholder {
+  color: #777;
+}
+
+/* ===== Slider ===== */
+.filters input[type="range"] {
+  accent-color: #ff4500;
+  cursor: pointer;
+}
+
+.filters p {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin: 4px 0 12px;
+}
+
+#precio-valor {
+  display: inline-block;
+  margin-left: 6px;
+  color: #ff7b42;
+  font-weight: 500;
+}
+
+/* ===== Botón ===== */
+.btn-filtrar {
+  width: 100%;
+  background-color: #ff3838;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 16px;
+  font-weight: 500;
+}
+
+.btn-filtrar:hover {
+  background-color: #ff5757;
+}
+
+/* ===== Tarjetas de motos ===== */
+.motos-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem;
+  padding: 1.5rem;
+  align-items: start;
+}
+
+/* --- TARJETA INDIVIDUAL --- */
+.moto-card {
+  background-color: #181818;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: auto; 
+  max-width: 430px;
+  margin: 0 auto;
+}
+
+.moto-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+}
+
+/* ===== Animaciones de entrada y salida de tarjetas ===== */
+.moto-card {
+  opacity: 0;
+  transform: translateY(15px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.moto-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.motos-section.fade-out {
+  opacity: 0;
+  transform: scale(0.98);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+/*==============================================*/
+
+/* --- IMAGEN --- */
+.moto-image {
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+}
+
+.moto-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* --- INFORMACIÓN --- */
+.moto-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 1rem 1.3rem;
+}
+
+.moto-info h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.moto-info h4 {
+  margin: 0.25rem 0;
+  color: #ccc;
+  font-size: 0.95rem;
+  display: -webkit-box; 
+  -webkit-line-clamp: 1; 
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+.moto-details {
+  color: #aaa;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.price {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #f5f5f5;
+  margin: 0.5rem 0 0.8rem;
+}
+
+/* --- BOTONES --- */
+.moto-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn-contact {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-contact:hover {
+  background-color: #0056b3;
+}
+
+.btn-whatsapp img {
+  width: 30px;
+  height: 30px;
+}
+
+.btn-whatsapp img:hover {
+  transform: scale(1.1);
+}
+
+
+/*=====Paginacion========*/
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 30px 0;
+  margin-left: 1350px;
+  max-height: 40px;
+}
+
+.page-btn {
+  background-color: #222;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.page-btn:hover {
+  background-color: #444;
+}
+
+.page-btn.active {
+  background-color: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+
+/* Footer */
+.footer-dark {
+  background-color: #110;
+  color: #f5f5f5;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-dark .footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.footer-dark h3 {
+  color: #c8102e; 
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.footer-dark ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-dark ul li {
+  margin: 6px 0;
+}
+
+.footer-dark a {
+  color: #f5f5f5;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-dark a:hover {
+  color: #c8102e; 
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  border-top: 1px solid #333;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #bbb;
+}
+
+.footer-bottom .apps img {
+  height: 40px;
+  margin: 10px;
+}
+/* FIN Footer */
+
+/* ===== Responsivo ===== */
+@media (max-width: 900px) {
+  .marketplace-container {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    border-right: none;
+    border-bottom: 1px solid #333;
+  }
+
+  .motos-section {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .motos-section {
+    grid-template-columns: 1fr;
+  }
+}
+

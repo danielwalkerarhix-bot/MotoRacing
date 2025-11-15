@@ -1,0 +1,171 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  color: white;
+  display: flex;             
+  align-items: center;        
+  justify-content: center;
+  padding: 10px 20px;
+  gap: 15px;  
+  background-color: #000000;    
+}
+
+.logo img {
+  width: 110px;                
+  height: auto;               
+  display: block;
+  margin-left: -550px;             
+}
+
+
+
+.pago-contenedor {
+  max-width: 900px;
+  margin: 30px auto;
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  display: flex;
+  gap: 40px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.detalle-moto {
+  flex: 1;
+  text-align: center;
+}
+
+.detalle-moto img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+#precio-moto {
+  font-size: 1.3rem;
+  color: #000000;
+  margin-top: 10px;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.metodos-pago {
+  flex: 1;
+}
+
+.metodos-pago label {
+  display: block;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.mensaje-oculto {
+  display: none;
+  background: #fff3cd;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 8px;
+  border-left: 5px solid #800a0a;
+}
+
+#generar-codigo {
+  display: inline-block;
+  margin-top: 10px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#generar-codigo:hover {
+  text-decoration: underline;
+}
+
+.btn-confirmar {
+  display: block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #ec0a0a;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-confirmar:hover {
+  background: #ad1111;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #222;
+  color: #fff;
+  margin-top: 50px;
+}
+
+/* Footer */
+footer {
+  text-align: left;
+}
+
+.footer-dark {
+  background-color: rgb(16, 16, 16);
+  color: #f5f5f5;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-dark .footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.footer-dark h3 {
+  color: #c8102e; 
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.footer-dark ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-dark ul li {
+  margin: 6px 0;
+}
+
+.footer-dark a {
+  color: #f5f5f5;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-dark a:hover {
+  color: #c8102e; 
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  border-top: 1px solid #333;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #bbb;
+}
+
+.footer-bottom .apps img {
+  height: 40px;
+  margin: 10px;
+}
+/* FIN Footer */

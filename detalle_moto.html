@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <title>Detalle Moto</title>
+  <link rel="stylesheet" href="detalle_moto.css">
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <!-- Logo -->
+      <div class="logo">
+        <img src="img/logotipo3.png" alt="Logo Mundo de Motos">
+      </div>
+
+      <!-- Menú -->
+      <nav>
+        <ul class="menu">
+          <li><a href="#SCcompra">COMPRAR / VENDER</a></li>
+          <li><a href="#SCmarketplace">MARKETPLACE</a></li>
+          <li><a href="#SCfinanciar">FINANCIAR</a></li>
+          <li><a href="#SCseguros">SEGUROS</a></li>
+          <li><a href="#SCnoticias">NOTICIAS</a></li>
+        </ul>
+      </nav>
+
+      <!-- Usuario -->
+      <div class="usuario">
+        <a href="#" class="favorito">♡</a>
+        <a href="#" class="login">
+          <span>Ingresar</span>
+          <img src="img/favorito.png" alt="Usuario">
+        </a>
+      </div>
+    </div>
+  </header>
+  <div class="volver-det" >
+    <li><a href="marketplace.html" onclick="window.history.back()"> &#9664; volver </a></li> 
+  </div>
+  <main class="detalle-container">
+    <!-- GALERÍA -->
+    <section class="galeria">
+      <div class="galeria-principal">
+        <button class="flecha flecha-izquierda">❮</button>
+        <img id="imagen-principal" src="img/prueba_detalle1.jpg" alt="Moto principal">
+        <button class="flecha flecha-derecha">❯</button>
+        <div class="contador"><span id="indice-actual">1</span> / <span id="total-imagenes">4</span></div>
+      </div>
+
+      <div class="miniaturas">
+        <img src="img/prueba_detalle1.jpg" class="miniatura activa" alt="Miniatura 1">
+        <img src="img/prueba_detalle2.jpg" class="miniatura" alt="Miniatura 2">
+        <img src="img/prueba_detalle3.jpg" class="miniatura" alt="Miniatura 3">
+        <img src="img/prueba_detalle4.jpg" class="miniatura" alt="Miniatura 4">
+      </div>
+    </section>
+
+    <!-- INFORMACIÓN -->
+    <section class="info">
+      <h1 id="titulo-moto">Yamaha MT-09 2024</h1>
+      <p id="descripcion-moto">
+        La Yamaha MT-09 combina potencia, diseño agresivo y tecnología de última generación.
+        Ideal para quienes buscan adrenalina y rendimiento en carretera.
+      </p>
+
+      <div class="detalle-precio">
+        <span class="etiqueta">Precio:</span>
+        <span id="precio-moto" class="precio">$ 48.900.000</span>
+      </div>
+
+      <ul class="detalle-lista">
+        <li><strong>Cilindraje:</strong> 200 cc</li>
+        <li><strong>Marca:</strong> bajaj</li>
+        <li><strong>Tipo de moto:</strong> naked</li>
+        <li><strong>Ubicación:</strong> sincelejo</li>
+      </ul>
+
+      <div class="botones">
+        <button class="btn-contacto">Contactar vendedor</button>
+        <button class="btn-volver" onclick="comprarAhora()">Comprar ahora</button>
+
+      </div>
+    </section>
+  </main>
+
+  <section class="compra-segura">
+  <div class="compra-header">
+    <span class="icono">⚠️</span>
+    <h3>Consejos para una compra segura</h3>
+    <button class="toggle-btn" aria-label="Mostrar u ocultar consejos">▼</button>
+  </div>
+
+  <div class="compra-contenido">
+    <p>
+      Hable directamente con el comprador por teléfono. No compre un vehículo sin verlo primero personalmente y verifique toda su documentación.
+    </p>
+    <p>
+      No envíe dinero al exterior. Tenga precaución si mencionan ventas rápidas por algún motivo. No utilice servicios de pago anónimos o giros de dinero.
+    </p>
+    <p>
+      Muestre el vehículo (o vea el auto de su interés) en un lugar seguro, por ejemplo en el parqueadero de un centro comercial, y siempre esté acompañado por personas de confianza.
+    </p>
+    <p>
+      Lea cuidadosamente nuestros <a href="#" class="link-condiciones">Términos y Condiciones</a>.
+    </p>
+  </div>
+</section>
+
+
+  <!-- Footer oscuro -->
+<footer class="footer-dark">
+  <div class="footer-container">
+    
+    <div class="footer-col">
+      <h3>¿Necesitas ayuda?</h3>
+      <p>📲 <a href="#">Chatea con un asistente virtual</a></p>
+      <p>📝 <a href="#">Crea o edita tus solicitudes</a></p>
+      <p><strong>Horario de atención:</strong></p>
+      <p>Lunes a Viernes <br> 7:00 a.m. – 5:00 p.m.</p>
+      <p>Sábados <br> 8:00 a.m. – 1:00 p.m.</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Buscar</h3>
+      <ul>
+        <li><a href="#">Encuentra un carro</a></li>
+        <li><a href="#">Encuentra una moto</a></li>
+      </ul>
+
+      <h3>Vender</h3>
+      <ul>
+        <li><a href="#">Publicar mi vehículo</a></li>
+        <li><a href="#">Contactar a un asesor</a></li>
+      </ul>
+
+      <h3>Financiar</h3>
+      <ul>
+        <li><a href="#">Simular crédito</a></li>
+        <li><a href="#">Compra de cartera</a></li>
+        <li><a href="#">Tarjeta de Crédito AV Villas CarroYa</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Seguros</h3>
+      <ul>
+        <li><a href="#">Compra tu SOAT</a></li>
+        <li><a href="#">Compra tu Todo Riesgo</a></li>
+        <li><a href="#">Bicis y scooter</a></li>
+        <li><a href="#">Seguros de viajes</a></li>
+        <li><a href="#">Accidentes personales</a></li>
+        <li><a href="#">Vehículos pesados</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Servicios</h3>
+      <ul>
+        <li><a href="#">FacilPass</a></li>
+        <li><a href="#">Parqueadero a tu alcance</a></li>
+        <li><a href="#">Llantas, rines y accesorios</a></li>
+        <li><a href="#">Trámites Vehiculares</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Accesos rápidos</h3>
+      <ul>
+        <li><a href="#">Formulario para selección de canales</a></li>
+        <li><a href="#">Código de ética</a></li>
+        <li><a href="#">Línea ética ADL digital Lab</a></li>
+        <li><a href="#">Línea ética AVAL</a></li>
+        <li><a href="#">SAGRILAFT</a></li>
+        <li><a href="#">ABAC</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>📥 Descarga nuestra App en:</p>
+    <div class="apps">
+      <a href="#"><img src="img/playstore.png" alt="App Store"></a>
+      <a href="#"><img src="img/appstore.png" alt="Google Play"></a>
+    </div>
+    <p>© 2025 MOTORACING. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+  const data = JSON.parse(localStorage.getItem("motoSeleccionada") || "{}");
+
+  if (!data.nombre) return;
+
+  // Título, descripción y precio
+  document.getElementById("titulo-moto").textContent = data.nombre;
+  document.getElementById("descripcion-moto").textContent = data.descripcion;
+  document.getElementById("precio-moto").textContent = data.precio;
+
+  // Galería dinámica (solo si tus miniaturas e imagen principal existen)
+  const principal = document.getElementById("imagen-principal");
+  const miniaturas = document.querySelectorAll(".miniatura");
+  const indiceActual = document.getElementById("indice-actual");
+  const totalImagenes = document.getElementById("total-imagenes");
+  const btnIzquierda = document.querySelector(".flecha-izquierda");
+  const btnDerecha = document.querySelector(".flecha-derecha");
+
+  let indice = 0;
+  const galeria = data.galeria || [principal.src];
+  totalImagenes.textContent = galeria.length;
+
+  function actualizarImagen(nuevoIndice) {
+    indice = (nuevoIndice + galeria.length) % galeria.length;
+    principal.src = galeria[indice];
+    indiceActual.textContent = indice + 1;
+
+    miniaturas.forEach(t => t.classList.remove("activa"));
+    if (miniaturas[indice]) miniaturas[indice].classList.add("activa");
+  }
+
+  miniaturas.forEach((thumb, i) => {
+    thumb.addEventListener("click", () => actualizarImagen(i));
+  });
+
+  btnIzquierda.addEventListener("click", () => actualizarImagen(indice - 1));
+  btnDerecha.addEventListener("click", () => actualizarImagen(indice + 1));
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const moto = JSON.parse(localStorage.getItem("motoSeleccionada"));
+  if (!moto) return;
+
+  // Ejemplo de cómo mostrar la información (ajústalo según tu estructura)
+  document.querySelector(".detalle-nombre").textContent = moto.nombre;
+  document.querySelector(".detalle-imagen").src = moto.imagen;
+  document.querySelector(".detalle-detalle").textContent = moto.detalle;
+  document.querySelector(".detalle-precio").textContent = moto.precio;
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const btn = document.querySelector(".toggle-btn");
+  const contenido = document.querySelector(".compra-contenido");
+  const header = document.querySelector(".compra-header");
+
+  header.addEventListener("click", () => {
+    const visible = contenido.style.display === "block";
+    contenido.style.display = visible ? "none" : "block";
+    btn.classList.toggle("rotar", !visible);
+  });
+});
+</script>
+
+
+<script src="motos.js"></script>
+<script src="main.js"></script>
+
+<script>
+function comprarAhora() {
+  const data = JSON.parse(localStorage.getItem("motoSeleccionada") || "{}");
+
+  if (!data.nombre) {
+    alert("No se ha cargado correctamente la información de la moto.");
+    return;
+  }
+
+  // Asegurar que la imagen principal actual se guarde correctamente
+  data.imagen = document.getElementById("imagen-principal").src;
+
+  // Guardamos de nuevo toda la información (incluyendo galería y otros campos)
+  localStorage.setItem("motoSeleccionada", JSON.stringify(data));
+
+  // Redirigir a la página de pagos
+  window.location.href = "pagos.html";
+}
+</script>
+
+
+</body>
+</html>
+

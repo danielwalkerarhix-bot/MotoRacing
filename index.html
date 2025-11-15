@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <title>MOTORACING</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+  <div class="header-container">
+    <!-- Logo -->
+    <div class="logo">
+      <img src="img/logotipo3.png" alt="Logo Mundo de Motos">
+    </div>
+
+    <!-- Menú -->
+    <nav>
+      <ul class="menu">
+        <li><a href="#SCcompra">COMPRAR / VENDER</a></li>
+        <li><a href="#SCmarketplace">MARKETPLACE</a></li>
+        <li><a href="#SCfinanciar">FINANCIAR</a></li>
+        <li><a href="#SCseguros">SEGUROS</a></li>
+        <li><a href="#SCnoticias">NOTICIAS</a></li>
+      </ul>
+    </nav>
+
+    <!-- Usuario -->
+    <div class="usuario">
+      <a href="#" class="favorito">♡</a>
+      <a href="#" class="login">
+        <span>Ingresar</span>
+        <img src="img/favorito.png" alt="Usuario">
+      </a>
+    </div>
+  </div>
+</header>
+
+<!--imagen de portada 1-->
+<section class="portada">
+  <div class="portada-inner">
+    <img src="img/portadas/portada.png" alt="Portada MotoRacing">
+  </div>
+</section>
+
+<!-- seccion ventas -->
+<section class="seccion-doble" id="SCcompra">
+  <!-- Tarjeta izquierda -->
+  <div class="card">
+    <h2><span>Encuentra</span> la moto ideal para ti</h2>
+    
+    <form class="form-busqueda" id="form-index-busqueda">
+  <div class="form-group">
+    <label for="tipo">Tipo de moto</label>
+    <select id="tipo">
+      <option value="">Todos los tipos</option>
+      <option value="adventure">Adventure</option>
+      <option value="crusero">Crusero</option>
+      <option value="deportivas">Deportivas</option>
+      <option value="naked">Naked</option>
+      <option value="scooter">Scooter</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="marca">Marca</label>
+    <select id="marca">
+      <option value="">Todas las marcas</option>
+      <option value="yamaha">Yamaha</option>
+      <option value="kawasaki">Kawasaki</option>
+      <option value="honda">Honda</option>
+      <option value="bajaj">Bajaj</option>
+      <option value="akt">Akt</option>
+      <option value="victory">Victory</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="linea">Cilindraje</label>
+    <select id="linea">
+      <option value="">Todos los cilindrajes</option>
+      <option value="bajo">Bajo (70 - 299 cc)</option>
+      <option value="medio">Medio (300 - 699 cc)</option>
+      <option value="alto">Alto (700 - 1300 cc)</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="anio">Año</label>
+    <select id="anio">
+      <option value="">Todos los años</option>
+      <option>2025</option>
+      <option>2024</option>
+      <option>2023</option>
+      <option>2022</option>
+      <option>2021</option>
+      <option>2020</option>
+      <option>2019</option>
+    </select>
+  </div>
+
+    <button type="submit" class="btn-buscar">Buscar</button>
+  </form>
+    
+  </div>
+
+  <!-- Tarjeta derecha -->
+  <div class="card" id="SCvender">
+    <h2><span>Vende</span> fácil y rápido</h2>
+
+    <div class="vende-opciones">
+      <!-- OPCIÓN 1 -->
+      <div class="opcion">
+        <img src="img/vender/vender_1.png" alt="Vender por MotoRacing">
+        <div class="opcion-contenido">
+          <h3>Nosotros lo <span>hacemos por ti</span></h3>
+          <p>Nos encargamos de todo el proceso de venta de forma segura.</p>
+          <button class="btn-secundario">Véndelo por mí</button>
+        </div>
+      </div>
+
+      <!-- OPCIÓN 2 -->
+      <div class="opcion">
+        <img src="img/vender/vender_2.png" alt="Vender tú mismo">
+        <div class="opcion-contenido">
+          <h3>Puedes <span>venderlo tú mismo</span></h3>
+          <p>Publica, negocia y vende directamente sin preocupaciones.</p>
+          <button class="btn-secundario">Publicar ahora</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- FIN seccion ventas -->
+
+<!--seccion de motos-->
+<section class="motos-destacadas" id="SCmarketplace">
+    <h2>Tenemos estas <span>opciones para ti</span></h2>
+    <p style="color: rgb(255, 255, 255);">Estos son algunas motos que sabemos te van a gustar</p>
+
+    <div class="tabs">
+        <button class="tab activo">Motos disponibles</button>
+    </div>
+
+    <div class="cardsm">
+        <!-- Moto 1 -->
+          <a href="#" class="cardm" >
+            <button class="favorito">♡</button>
+            <img src="img/segmento_motos/deportivas/medioCC/moto1.png" alt="Yamaha R3">
+            <h3>Yamaha R3</h3>
+            <p class="detalle">🏍 Medellín | 2021 | 12.500 Km | Placa **H</p>
+            <p class="precio">$22.000.000</p>
+          </a>
+
+        <!-- Moto 2 -->
+          <a href="#" class="cardm">
+            <button class="favorito">♡</button>
+            <img src="img/segmento_motos/deportivas/medioCC/moto2.png" alt="Honda CBR 500R">
+            <h3>Honda CBR 500R</h3>
+            <p class="detalle">🏍 Bogotá | 2020 | 18.000 Km |-- Placa **G</p>
+            <p class="precio">$28.500.000</p>
+          </a>
+
+        <!-- Moto 3 -->
+          <a href="#" class="cardm">
+            <button class="favorito">♡</button>
+            <img src="img/segmento_motos/naked/AltoCC/moto3.png" alt="Kawasaki Z900">
+            <h3>Kawasaki Z900</h3>
+            <p class="detalle">🏍 Cali COL | 2022 | 7.200 Km |-- Placa **G</p>
+            <p class="precio">$45.000.000</p>
+          </a>
+
+        <!-- Moto 4 -->
+          <a href="#" class="cardm">
+            <button class="favorito">♡</button>
+            <img src="img/segmento_motos/naked/AltoCC/moto4.png" alt="Suzuki GSX-S750">
+            <h3>Suzuki GSX-S750</h3>
+            <p class="detalle">🏍 Barranquilla | 2019 | 25.600 Km | Placa **F</p>
+            <p class="precio">$32.000.000</p>
+          </a>
+
+        <!-- Moto 5 -->
+          <a href="#" class="cardm">
+            <button class="favorito">♡</button>
+            <img src="img/segmento_motos/naked/medioCC/moto5.png" alt="BMW G 310 R">
+            <h3>BMW G 310 R</h3>
+            <p class="detalle">🏍 Bogotá | 2021 | 9.300 Km |-- Placa **G</p>
+            <p class="precio">$21.500.000</p>
+          </a>
+
+          <!-- Moto 6 -->
+          <a href="#" class="cardm">
+            <button class="favorito">♡</button>
+            <img src="img/segmento_motos/naked/AltoCC/moto6.png" alt="YAMAHA MT-09 V2">
+            <h3>YAMAHA MT-09</h3>
+            <p class="detalle">🏍 Sincé | 2019 | 25.300 Km |-- Placa **G</p>
+            <p class="precio">$51.500.000</p>
+          </a>
+
+          <!-- Moto 7 -->
+          <a href="#" class="cardm">
+            <button class="favorito">♡</button>
+            <img src="img/segmento_motos/naked/AltoCC/moto7.png" alt="YAMAHA XJ6">
+            <h3>YAMAHA XJ6</h3>
+            <p class="detalle">🏍 Montería | 2013 | 36.500 Km |-- Placa **E</p>
+            <p class="precio">$21.500.000</p>
+          </a>
+
+          <!-- Moto 8 -->
+          <a href="#" class="cardm">
+            <button class="favorito">♡</button>
+            <img src="img/segmento_motos/deportivas/AltoCC/moto8.png" alt="DUCATI V4 PANIGALE">
+            <h3>DUCATI PANIGALE V4 </h3>
+            <p class="detalle">🏍 Sincelejo | 2022 | 6.200 Km |-- Placa **G</p>
+            <p class="precio">$112.500.000</p>
+          </a>
+    </div>
+
+    <a href="marketplace.html" class="ver-motos" style="margin-left: 1000px; ">Ver motos →</a>
+</section>
+<!--FIN de seccion de motos-->
+<!----------------------------->
+<!--Financiasion-->
+<section class="financiar" id="SCfinanciar">
+  <h2>Tu mejor opción de <span>crédito</span></h2>
+  <p style="color: rgb(255, 255, 255);">
+    Encuentra el financiamiento ideal para ti con opciones flexibles y adaptadas a tus necesidades.
+  </p>
+
+  <div class="financiar-cards">
+    <!-- Card 1 -->
+    <div class="financiar-card">
+      <img src="img/financiacion/financiar1.png" alt="Simula tu crédito">
+      <div class="financiar-content">
+        <h3>Simula y solicita tu <span>crédito</span></h3>
+        <p>En segundos encuentra la opción de crédito que mejor se adapta a tu proyecto.</p>
+        <a href="#" class="financiar-btn">Simular tu crédito</a>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="financiar-card">
+      <img src="img/financiacion/financiar2.png" alt="Compra de cartera">
+      <div class="financiar-content">
+        <h3>Compra de <span>cartera</span></h3>
+        <p>Traslada tu deuda a una mejor opción con tasas competitivas y plazos flexibles.</p>
+        <a href="#" class="financiar-btn">Solicitar compra de cartera</a>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="financiar-card">
+      <img src="img/financiacion/financiar3.png" alt="Tarjeta de crédito">
+      <div class="financiar-content">
+        <h3>Tarjeta de crédito <span>MotoRG</span></h3>
+        <p>Recibe hasta 500 mil pesos en cashback por comprar SOAT, gasolina y más.</p>
+        <a href="#" class="financiar-btn">Pídela ahora</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!--FIN financision-->
+
+<!--imagen de portada 2-->
+<section class="portada2">
+  <div class="portada2-inner">
+    <img src="img/portadas/portada2.png" alt="Portada 2 MotoRacing">
+  </div>
+</section>
+
+<!--Seguros-->
+<section class="seguros" id="SCseguros">
+  <h2>Los mejores <span>seguros</span> para ti</h2>
+  <p style="color: rgb(255, 255, 255);">
+    Encuentra la protección ideal para ti con seguros confiables, flexibles y adaptados a tus necesidades.
+  </p>
+
+  <!-- Tarjetas grandes -->
+  <div class="seguros-top">
+    <div class="seguro-card grande">
+      <img src="img/seguros/seguro1.webp" alt="SOAT">
+      <div class="seguro-content">
+        <h3><span>SOAT</span></h3>
+        <p>Seguro obligatorio que cubre gastos médicos, incapacidad y fallecimiento en un accidente de tránsito en Colombia.</p>
+        <a href="#" class="seguro-btn">Comprar</a>
+      </div>
+    </div>
+
+    <div class="seguro-card grande">
+      <img src="img/seguros/seguro2.webp" alt="Seguro Todo Riesgo">
+      <div class="seguro-content">
+        <h3><span>Seguro Todo Riesgo</span></h3>
+        <p>Cobertura integral para tu vehículo, protegiéndote contra accidentes, robos, daños y responsabilidad civil.</p>
+        <a href="#" class="seguro-btn">Comprar</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tarjetas pequeñas -->
+  <div class="seguros-bottom">
+    <div class="seguro-card chico">
+      <img src="img/seguros/seguro3.webp" alt="Bicis y Scooter">
+      <div>
+        <h4><span>Bicis y Scooter</span></h4>
+        <p>El Seguro para Bicis y Scooters te protege contra robos, accidentes y daños, brindándote seguridad y respaldo.</p>
+        <a href="#">Comprar →</a>
+      </div>
+    </div>
+
+    <div class="seguro-card chico">
+      <img src="img/seguros/seguro4.webp" alt="Seguros de viaje">
+      <div>
+        <h4><span>Seguros de viaje</span></h4>
+        <p>Asistencia médica, protección ante imprevistos y respaldo en todo momento para que viajes con total tranquilidad.</p>
+        <a href="#">Comprar →</a>
+      </div>
+    </div>
+
+    <div class="seguro-card chico">
+      <img src="img/seguros/seguro5.webp" alt="Accidentes personales">
+      <div>
+        <h4><span>Accidentes personales</span></h4>
+        <p>Protección ante imprevistos, cubriendo gastos médicos, incapacidad y fallecimiento, para tu seguridad y la de tu familia.</p>
+        <a href="#">Comprar →</a>
+      </div>
+    </div>
+
+    <div class="seguro-card chico">
+      <img src="img/seguros/seguro6.webp" alt="Vehículos pesados">
+      <div>
+        <h4><span>Vehículos pesados</span></h4>
+        <p>Cobertura contra accidentes, robos y daños, protegiendo tu inversión y garantizando seguridad en cada viaje.</p>
+        <a href="#">Comprar →</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!--FIN seguros-->
+<!------------------------------------>
+<!--noticias-->
+<section class="noticias" id="SCnoticias">
+  <h2><span>Noticias</span> de movilidad</h2>
+  <p style="color:rgb(255, 255, 255);">Mantente informado sobre cambios, avances y tendencias en transporte, infraestructura y movilidad sostenible.</p>
+
+  <div class="noticias-grid">
+    <div class="noticia-card">
+      <img src="img/noticias/noticias1.jpg" alt="Noticia 1">
+      <div class="noticia-info">
+        <span class="fecha">Septiembre 15 de 2025</span>
+        <h3>¿Cómo funciona el pago automático en peajes y parqueaderos en Colombia?</h3>
+      </div>
+    </div>
+
+    <div class="noticia-card">
+      <img src="img/noticias/noticias2.jpg" alt="Noticia 2">
+      <div class="noticia-info">
+        <span class="fecha">Septiembre 11 de 2025</span>
+        <h3>El Secreto Detrás de las Motos Certificadas por MotoRacing</h3>
+      </div>
+    </div>
+
+    <div class="noticia-card">
+      <img src="img/noticias/noticias3.jpg" alt="Noticia 3">
+      <div class="noticia-info">
+        <span class="fecha">Septiembre 8 de 2025</span>
+        <h3>¿Dónde encontrar la mejor opción de compra de cartera en Colombia?</h3>
+      </div>
+    </div>
+
+    <div class="noticia-card">
+      <img src="img/noticias/noticias4.jpg" alt="Noticia 4">
+      <div class="noticia-info">
+        <span class="fecha">Septiembre 2 de 2025</span>
+        <h3>¿Cómo buscar las motos certificadas en MotoRacing y comprar sin riesgos?</h3>
+      </div>
+    </div>
+
+    <div class="noticia-card">
+      <img src="img/noticias/noticias5.jpg" alt="Noticia 5">
+      <div class="noticia-info">
+        <span class="fecha">Septiembre 1 de 2025</span>
+        <h3>¡Ponte al volante de una experiencia más fluida y eficiente en carretera!</h3>
+      </div>
+    </div>
+  </div>
+
+  <div class="ver-masnoti">
+    <a href="#">Ver todas las noticias →</a>
+  </div>
+</section>
+<!--FIN noticias-->
+<!---------------------------->
+<!--aliados y marcas-->
+<section class="aliados">
+  <h2><span>Concesionarios</span> aliados</h2>
+
+  <!-- Carrusel con Swiper -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="img/aliados_img/ali1.webp" alt="WCAR"></div>
+      <div class="swiper-slide"><img src="img/aliados_img/ali2.webp" alt="Sotileza Automoviles"></div>
+      <div class="swiper-slide"><img src="img/aliados_img/ali3.webp" alt="AP autos"></div>
+      <div class="swiper-slide"><img src="img/aliados_img/ali4.webp" alt="AUTOLIKE"></div>
+      <div class="swiper-slide"><img src="img/aliados_img/ali5.webp" alt="ESCALAUTOS"></div>
+      <div class="swiper-slide"><img src="img/aliados_img/ali6.webp" alt="CARSAFF"></div>
+      <div class="swiper-slide"><img src="img/aliados_img/ali7.webp" alt="IDEAL CARS"></div>
+      <div class="swiper-slide"><img src="img/aliados_img/ali8.webp" alt="SG VEHICULOS"></div>
+      <div class="swiper-slide"><img src="img/aliados_img/ali9.webp" alt="CARIBE"></div>
+      <div class="swiper-slide"><img src="img/aliados_img/ali10.webp" alt="AUTONLINE"></div>
+    </div>
+
+    <!-- Botones de navegación -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+
+  <!-- Separador -->
+  <hr class="separador">
+
+  <h2><span>Marcas</span> más buscadas</h2>
+  <!-- Carrusel de Marcas -->
+  <div class="swiper marcas-swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="img/marcas/carca1.webp" alt="Chevrolet"></div>
+      <div class="swiper-slide"><img src="img/marcas/marca12.webp" alt="Renault"></div>
+      <div class="swiper-slide"><img src="img/marcas/marca7.webp" alt="Mazda"></div>
+      <div class="swiper-slide"><img src="img/marcas/marca4.webp" alt="KIA"></div>
+      <div class="swiper-slide"><img src="img/marcas/marca3.webp" alt="Hyundai"></div>
+      <div class="swiper-slide"><img src="img/marcas/marca2.webp" alt="Nissan"></div>
+      <div class="swiper-slide"><img src="img/marcas/marca6.webp" alt="Yamaha"></div>
+      <div class="swiper-slide"><img src="img/marcas/marca5.webp" alt="Suzuki"></div>
+      <div class="swiper-slide"><img src="img/marcas/marca8.webp" alt="Toyota"></div>
+      <div class="swiper-slide"><img src="img/marcas/marca9.webp" alt="Toyota"></div>
+      <div class="swiper-slide"><img src="img/marcas/marca10.webp" alt="Toyota"></div>
+      <div class="swiper-slide"><img src="img/marcas/marca11.webp" alt="Toyota"></div>
+      <div class="swiper-slide"><img src="img/marcas/marca13.webp" alt="Toyota"></div>
+    </div>
+    <!-- Botones -->
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+
+  <h5 class="daniel">-ferrari, lamborgini y bugati no quisieron aparecer-</h5>
+</section>
+<!--FIN aliados y marcas-->
+
+<!--imagen de portada 3-->
+<section class="portada2">
+  <div class="portada3-inner">
+    <img src="img/portadas/portada3.png" alt="Portada 3 MotoRacing">
+  </div>
+</section>
+
+  <!-- Footer oscuro -->
+<footer class="footer-dark">
+  <div class="footer-container">
+    
+    <div class="footer-col">
+      <h3>¿Necesitas ayuda?</h3>
+      <p>📲 <a href="#">Chatea con un asistente virtual</a></p>
+      <p>📝 <a href="#">Crea o edita tus solicitudes</a></p>
+      <p><strong>Horario de atención:</strong></p>
+      <p>Lunes a Viernes <br> 7:00 a.m. – 5:00 p.m.</p>
+      <p>Sábados <br> 8:00 a.m. – 1:00 p.m.</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Buscar</h3>
+      <ul>
+        <li><a href="#">Encuentra un carro</a></li>
+        <li><a href="#">Encuentra una moto</a></li>
+      </ul>
+
+      <h3>Vender</h3>
+      <ul>
+        <li><a href="#">Publicar mi vehículo</a></li>
+        <li><a href="#">Contactar a un asesor</a></li>
+      </ul>
+
+      <h3>Financiar</h3>
+      <ul>
+        <li><a href="#">Simular crédito</a></li>
+        <li><a href="#">Compra de cartera</a></li>
+        <li><a href="#">Tarjeta de Crédito AV Villas CarroYa</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Seguros</h3>
+      <ul>
+        <li><a href="#">Compra tu SOAT</a></li>
+        <li><a href="#">Compra tu Todo Riesgo</a></li>
+        <li><a href="#">Bicis y scooter</a></li>
+        <li><a href="#">Seguros de viajes</a></li>
+        <li><a href="#">Accidentes personales</a></li>
+        <li><a href="#">Vehículos pesados</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Servicios</h3>
+      <ul>
+        <li><a href="#">FacilPass</a></li>
+        <li><a href="#">Parqueadero a tu alcance</a></li>
+        <li><a href="#">Llantas, rines y accesorios</a></li>
+        <li><a href="#">Trámites Vehiculares</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Accesos rápidos</h3>
+      <ul>
+        <li><a href="#">Formulario para selección de canales</a></li>
+        <li><a href="#">Código de ética</a></li>
+        <li><a href="#">Línea ética ADL digital Lab</a></li>
+        <li><a href="#">Línea ética AVAL</a></li>
+        <li><a href="#">SAGRILAFT</a></li>
+        <li><a href="#">ABAC</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>📥 Descarga nuestra App en:</p>
+    <div class="apps">
+      <a href="#"><img src="img/playstore.png" alt="App Store"></a>
+      <a href="#"><img src="img/appstore.png" alt="Google Play"></a>
+    </div>
+    <p>© 2025 MOTORACING. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- Tu JS general -->
+<script src="main.js"></script>
+
+<!--  Formulario de búsqueda -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const formBusqueda = document.getElementById("form-index-busqueda");
+  if (!formBusqueda) return;
+
+  formBusqueda.addEventListener("submit", e => {
+    e.preventDefault();
+
+    const tipo = document.getElementById("tipo")?.value.trim();
+    const marca = document.getElementById("marca")?.value.trim();
+    const linea = document.getElementById("linea")?.value.trim();
+    const anio = document.getElementById("anio")?.value.trim();
+
+    const params = new URLSearchParams();
+    if (tipo) params.append("tipo", tipo);
+    if (marca) params.append("marca", marca);
+    if (linea) params.append("cilindraje", linea);
+    if (anio) params.append("anio", anio);
+
+    window.location.href = "marketplace.html?" + params.toString();
+  });
+});
+</script>
+
+<!--  Click en tarjetas del index -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const cards = document.querySelectorAll(".cardm");
+  if (!cards.length) return;
+
+  cards.forEach(card => {
+    card.addEventListener("click", e => {
+      // Evita que el clic en el botón favorito dispare el evento
+      if (e.target.classList.contains("favorito")) return;
+
+      e.preventDefault();
+
+      const nombre = card.querySelector("h3")?.textContent.trim();
+      const imagen = card.querySelector("img")?.getAttribute("src");
+      const detalle = card.querySelector(".detalle")?.textContent.trim();
+      const precio = card.querySelector(".precio")?.textContent.trim();
+
+      if (!nombre) return;
+
+      const motoData = { nombre, imagen, detalle, precio };
+      localStorage.setItem("motoSeleccionada", JSON.stringify(motoData));
+
+      window.location.href = "detalle_moto.html";
+    });
+  });
+});
+</script>
+
+</body>
+</html>

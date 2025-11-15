@@ -1,0 +1,966 @@
+html {
+  scroll-behavior: smooth;
+}
+* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding-top: 120px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #0d0d0d;
+  color: #f5f5f5;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: #1a1a1a;
+  padding: 10px 30px; 
+  border-radius: 0 0 10px 10px;
+  margin: 0;
+  height: 100px;
+
+  position: fixed;   
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;  
+}
+
+/* Contenedor superior (logo, titulo, usuario) */
+.header-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+}
+
+/* Logo */
+.logo img {
+  width: 140px;
+  height: auto;
+  margin-top: -15px;
+}
+
+/* FIN Título */
+/* --------------------------- */
+/* Usuario */
+.usuario {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+  margin-top: -5px;
+}
+
+.usuario .favorito {
+  font-size: 35px;
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s;
+  background: #850f0f;
+  margin-top: 37px;
+  margin-right: 120px;
+}
+
+.usuario .favorito:hover {
+  color: red;
+}
+
+.usuario .login {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none; 
+  color: #f9f6f6;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.usuario .login:hover {
+  color: red;
+}
+
+.usuario .login img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  object-fit: cover;
+}
+
+.usuario img {
+  width: 35px;
+  border-radius: 50%;
+}
+/* FIN usuario */
+/* --------------------------- */
+/* Menú */
+nav {
+  text-align: center;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  padding: 4px 10px;
+  transition: 0.3s;
+  position: relative;
+}
+
+.menu li a.active {
+  color: red;
+}
+
+.menu li a::after {
+  content: "";
+  position: absolute;
+  bottom: -2px; 
+  left: 26PX;
+  width: 0%;
+  height: 2px;
+  background: red;
+  transition: width 0.3s ease;
+}
+
+/* Línea animada en hover */
+.menu li a:hover::after {
+  width: 50%;
+}
+
+/* Línea fija cuando está activo */
+.menu li a.active::after {
+  width: 50%;
+}
+
+.menu li a:hover {
+  color: red;
+}
+/* FIN Menú */
+/* --------------------------- */
+/* portada */
+.portada{
+  align-items: center;
+}
+
+.portada {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  padding: 30px 20px;
+  background: transparent;
+}
+
+.portada-inner {
+  width: 100%;
+  max-width: 1200px; 
+}
+
+.portada img {
+  display: block;      
+  width: 100%;         
+  height: auto;
+  max-width: 1200px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+/* FIN portada */
+/* --------------------------- */
+/* seccion ventas */
+#SCcompra {
+  scroll-margin-top: 150px; 
+}
+#SCvender {
+  scroll-margin-top: 140px; 
+}
+.seccion-doble {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 40px auto;
+  flex-wrap: wrap;
+}
+/* tarjetas */
+.card {
+  background: #fff;
+  color: #111;
+  flex: 1;
+  min-width: 320px;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  border-top: 4px solid #b00000;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.4), 
+              0 0 40px rgba(255, 0, 0, 0.2); 
+  transform: translateY(-5px); 
+}
+
+.card h2 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+.card h2 span {
+  color: #b00000;
+}
+
+.form-busqueda {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+select {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+}
+
+.btn-buscar {
+  grid-column: span 2;
+  background: #b00000;
+  color: #fff;
+  padding: 12px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 20px;
+}
+.btn-buscar:hover {
+  background: #ff0000;
+}
+
+/* Tarjeta de vender */
+.vende-opciones {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.opcion {
+  display: flex;             
+  align-items: center;        
+  gap: 15px;                 
+  background: #fff;           
+  border-radius: 12px;
+  padding: 15px;
+  flex: 1 1 250px;
+  max-width: 500px;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+.opcion-contenido{
+  margin-bottom: 30px;
+  flex-wrap: nowrap;
+}
+.opcion img {
+  width: 110px;              
+  height: auto;
+  border-radius: 8px;
+  flex-shrink: 0;            
+  margin: 0;
+}
+.opcion h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  margin: 5px 0;
+}
+.opcion button {
+  margin: 5px 0;
+}
+.opcion span {
+  color: #b00000;
+}
+.opcion p {
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 12px;
+  margin: 5px 0;
+}
+.btn-secundario {
+  border: 1px solid #b00000;
+  background: transparent;
+  color: #b00000;
+  padding: 10px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-secundario:hover {
+  background: #b00000;
+  color: #fff;
+}
+/* FIN seccion ventas */
+/* --------------------------- */
+/* seccion de motos */
+#SCmarketplace {
+  scroll-margin-top: 70px; 
+}
+.motos-destacadas {
+    text-align: center;
+    padding: 50px 20px;
+    background: (0,0,0,0.6);
+    font-family: Arial, sans-serif;
+}
+
+.motos-destacadas h2 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.motos-destacadas h2 span {
+    color: #d50000;
+}
+
+.motos-destacadas p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.tab {
+    background: none;
+    border: none;
+    font-size: 1rem;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+}
+
+.tab.activo {
+    color: #d50000;
+    border-bottom: 2px solid #d50000;
+}
+
+.cardsm {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.cardm {
+    background: #fff;
+    border-radius: 10px;
+    border-top: 6px solid #b30000;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    padding: 15px;
+    text-align: left;
+    position: relative;
+    cursor: pointer;
+     transition: transform 0.2s ease, box-shadow 0.2s ease;
+     text-decoration: none;
+}
+.cardm:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.cardm img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #d50000;
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.favorito {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #fff;
+    border: none;
+    font-size: 1.2rem;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.cardm h3 {
+    font-size: 1.1rem;
+    margin: 5px 0;
+}
+
+.cardm .detalle {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.cardm .precio {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #000;
+}
+
+.ver-motos {
+    display: inline-block;
+    margin-top: 30px;
+    color: #0056d6;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FIN de la seccion de motos*/
+/* --------------------------- */
+/* financiasion */
+#SCfinanciar {
+  scroll-margin-top: 80px; 
+}
+.financiar {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.financiar h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.financiar h2 span {
+  color: #b30000; 
+}
+
+.financiar p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Contenedor de tarjetas */
+.financiar-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; /* Para que en móvil bajen */
+}
+
+/* Estilo de cada tarjeta */
+.financiar-card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 350px;
+  transition: transform 0.2s ease;
+}
+
+.financiar-card:hover {
+  transform: translateY(-5px);
+}
+
+.financiar-card img {
+  width: 105px;
+  margin-right: 15px;
+  border-radius: 10px;
+  margin-top: -25px;
+}
+
+.financiar-content {
+  text-align: left;
+}
+
+.financiar-content h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #000;
+}
+
+.financiar-content h3 span {
+  color: #b30000;
+}
+
+.financiar-content p {
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #444;
+}
+
+/* Botón */
+.financiar-btn {
+  display: inline-block;
+  padding: 8px 10px;
+  border: 1px solid #b30000;
+  border-radius: 20px;
+  color: #b30000;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.financiar-btn:hover {
+  background: #b30000;
+  color: #fff;
+}
+/* FIN financiasion */
+/* --------------------------- */
+/* portada */
+.portada2{
+  align-items: center;
+}
+
+.portada2 {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  padding: 30px 20px;
+  background: transparent;
+}
+
+.portada2-inner {
+  width: 100%;
+  max-width: 1200px; 
+}
+
+.portada2 img {
+  display: block;      
+  width: 100%;         
+  height: auto;
+  max-width: 1200px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+/* FIN portada */
+/* --------------------------- */
+/* seguros */
+#SCseguros {
+  scroll-margin-top: 80px; 
+}
+.seguros {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.seguros h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.seguros h2 span {
+  color: #b30000;
+}
+
+.seguros p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Tarjetas grandes */
+.seguros-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.seguro-card.grande {
+  display: flex;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 100%;
+  max-width: none;
+}
+
+.seguro-card.grande img {
+  width: 50%;
+  object-fit: cover;
+}
+
+.seguro-card img {
+  transition: transform 0.3s ease;
+}
+
+.seguro-card:hover img {
+  transform: scale(1.05);
+}
+
+.seguro-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.seguro-content h3 span {
+  color: #b30000;
+}
+
+.seguro-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 16px;
+  border: 1.5px solid #b30000;
+  border-radius: 20px;
+  color: #b30000;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.seguro-btn:hover {
+  background: #b30000;
+  color: #fff;
+}
+
+/* Tarjetas pequeñas */
+.seguros-bottom {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.seguro-card.chico {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+  text-align: left;
+}
+
+.seguro-card.chico img {
+  width: 150px;
+  height: 150px;
+  margin-right: 15px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.seguro-card.chico h4 span {
+  color: #b30000;
+}
+
+.seguro-card.chico a {
+  display: inline-block;
+  margin-top: 5px;
+  color: #b30000;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.seguro-card.chico a:hover {
+  text-decoration: underline;
+}
+/* FIN seguros*/
+/* --------------------------- */
+/* noticias*/
+#SCnoticias {
+  scroll-margin-top: 115px; 
+}
+.noticias {
+  text-align: center;
+  margin: 50px auto;
+  max-width: 1450px;
+}
+
+.noticias h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.noticias h2 span {
+  color: #c8102e; /* rojo para la palabra Noticias */
+}
+
+.noticias p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.noticias-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.noticia-card {
+  background: #fff;
+  border-radius: 12px;
+  border-top: 3px solid #b30000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: left;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.noticia-card:hover {
+  transform: translateY(-5px);
+}
+
+.noticia-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.noticia-info {
+  padding: 15px;
+}
+
+.noticia-info .fecha {
+  color: #c8102e;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.noticia-info h3 {
+  font-size: 16px;
+  font-weight: normal;
+  color: #222;
+}
+
+.ver-masnoti {
+  margin-top: 20px;
+  margin-left: 1270px; 
+}
+
+.ver-masnoti a {
+  color: brown;
+  font-weight: bold;
+  text-decoration: none;
+}
+/* FIN noticias*/
+/* --------------------------- */
+/*aliados y marcas*/
+.aliados {
+  text-align: center;
+  margin: 50px auto;
+  max-width: 1200px;
+  background-color: #ffff;
+  max-width: 1450px;
+  border-radius: 10px;
+  max-height: 2000px;
+}
+
+.aliados h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.daniel{
+  text-align: center;
+ color: #aba6a6;
+ margin-top: 50px;
+}
+
+.aliados h2 span {
+  color: #c8102e; 
+}
+
+/* Swiper */
+.mySwiper {
+  width: 100%;
+  padding: 20px 0;
+}
+
+.mySwiper .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 140px; 
+}
+
+.mySwiper .swiper-slide img {
+  max-height: 80px; 
+  max-width: 80%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  height: 120px; 
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.swiper-slide img:hover {
+  transform: scale(1.1); 
+}
+/* marcas */
+.marcas {
+  text-align: center;
+  margin: 50px auto;
+  max-width: 1200px;
+  background-color: #ffffff;
+  max-width: 1450px;
+  border-radius: 10px;
+  max-height: 2000px;
+  border-top: 1px solid #000; 
+}
+
+.marcas h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.marcas h2 span {
+  color: #c8102e;
+}
+
+/* Swiper solo para marcas */
+.marcasSwiper {
+  width: 100%;
+  padding: 20px 0;
+}
+
+.marcasSwiper .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 110px;
+}
+
+.marcasSwiper .swiper-slide img {
+  max-height: 100px;  
+  max-width: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.marcasSwiper .swiper-slide img:hover {
+  transform: scale(1.1);
+}
+/* FIN aliados y marcas */
+/*-----------------------------*/
+/* portada 3 */
+.portada3 {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  padding: 30px 20px;
+  background: transparent;
+  max-width: 100%;
+}
+
+.portada3-inner {
+  width: 100%;
+  max-width: 1200px; 
+}
+
+.portada3 img {
+  display: block;      
+  width: 100%;         
+  height: auto;
+  max-width: 1200px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+/* FIN portada 3 */
+/* --------------------------- */
+/* Footer */
+.footer-dark {
+  background-color: #111;
+  color: #f5f5f5;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-dark .footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.footer-dark h3 {
+  color: #c8102e; 
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.footer-dark ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-dark ul li {
+  margin: 6px 0;
+}
+
+.footer-dark a {
+  color: #f5f5f5;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-dark a:hover {
+  color: #c8102e; 
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  border-top: 1px solid #333;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #bbb;
+}
+
+.footer-bottom .apps img {
+  height: 40px;
+  margin: 10px;
+}
+/* FIN Footer */
